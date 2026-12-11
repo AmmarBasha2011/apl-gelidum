@@ -1,0 +1,20 @@
+{
+  "name": "gelidum",
+  "package": "gelidum",
+  "version": "1.0.0",
+  "title": "مكتبة gelidum للغة APL",
+  "description": "مكتبة gelidum للغة APL. كلمات عربية للغة APL تلف حزمة gelidum.",
+  "entry": "gelidum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gelidum"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gelidum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gelidum"
+}
